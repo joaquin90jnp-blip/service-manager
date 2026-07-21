@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Corte de cabello",
+    "description": "Corte de cabello profesional con lavado incluido",
+    "duration": 45,
+    "price": 25.0,
+    "category": "Peluquería",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Manicura completa",
+    "description": "Manicura con esmaltado semipermanente",
+    "duration": 60,
+    "price": 35.0,
+    "category": "Uñas",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Masaje relajante",
+    "description": "Masaje corporal relajante de 60 minutos",
+    "duration": 60,
+    "price": 55.0,
+    "category": "Masajes",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Limpieza facial",
+    "description": "Limpieza facial profunda con extracción",
+    "duration": 50,
+    "price": 45.0,
+    "category": "Facial",
+    "available": false
+  },
+  {
+    "id": 5,
+    "name": "Depilación láser",
+    "description": "Depilación láser diodo zona axilas",
+    "duration": 30,
+    "price": 40.0,
+    "category": "Depilación",
+    "available": true
+  }
+]
